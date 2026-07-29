@@ -1,0 +1,45 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(*)",
+      "Edit(C:/Users/hanne/Fw_filer/**)",
+      "Write(C:/Users/hanne/Fw_filer/**)"
+    ],
+    "deny": [
+      "Edit(C:/Users/hanne/Documents/**)",
+      "Edit(C:/Users/hanne/Desktop/**)",
+      "Edit(C:/Users/hanne/Downloads/**)",
+      "Edit(C:/Users/hanne/Pictures/**)",
+      "Edit(C:/Users/hanne/Videos/**)",
+      "Edit(C:/Users/hanne/Music/**)",
+      "Edit(C:/Windows/**)",
+      "Edit(C:/Program Files/**)",
+      "Edit(C:/Program Files (x86)/**)",
+      "Write(C:/Users/hanne/Documents/**)",
+      "Write(C:/Users/hanne/Desktop/**)",
+      "Write(C:/Users/hanne/Downloads/**)",
+      "Write(C:/Users/hanne/Pictures/**)",
+      "Write(C:/Users/hanne/Videos/**)",
+      "Write(C:/Users/hanne/Music/**)",
+      "Write(C:/Windows/**)",
+      "Write(C:/Program Files/**)",
+      "Write(C:/Program Files (x86)/**)",
+      "Bash(rm *)",
+      "Bash(rmdir *)",
+      "Bash(rd *)",
+      "Bash(del *)",
+      "Bash(git clean *)",
+      "Bash(git reset --hard *)",
+      "Bash(git push --force*)"
+    ]
+  },
+  "extraKnownMarketplaces": {
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    }
+  },
+  "autoUpdatesChannel": "latest"
+}
